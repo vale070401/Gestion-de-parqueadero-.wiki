@@ -2,7 +2,7 @@
 | -----| ---- |
 | Autor | Valentina 27/03/2022|
 | Nombre | Entrada vehículo  |
-| Descripción |registrar la entrada de los vehículos con los datos de placa, fecha y hora del ingreso, identificación del conductor   |
+| Descripción |Registrar la entrada de los vehículos con los datos de placa, fecha y hora del ingreso, identificación del conductor   |
 | Datos entrada| Placa, fecha y hora del ingreso, identificación del conductor  |
 | Datos salida| Conductor guardado |
 | Actor | Administrador  |
@@ -18,8 +18,8 @@
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
 | 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. validar si hay cupos en el parqueadero |
-| | 5. si hay cupos enviar mensaje de guardado |
+| | 4. Validar si hay cupos en el parqueadero |
+| | 5. Si hay cupos enviar mensaje de guardado |
 
 ## Excepciones
 
