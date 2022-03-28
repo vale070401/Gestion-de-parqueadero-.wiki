@@ -1,0 +1,1 @@
+Esta aplicación se construye para gestionar un parqueadero el cual cuenta con 20 espacios, se registran datos de entrada y de salida.
