@@ -1,12 +1,32 @@
 | Campo| Información|
 | -----| ---- |
-| Autor | Vinni - 17/03/2022 |
-| Nombre | Crear Cita |
-| Descripción | Crear una cita con los datos de nombre, identificación y fecha de Nacimiento del paciente, fecha de la cita y tipo de cita (Odontología, Medicina general y Medicina Pediátrica. ) |
-| Datos entrada| nombre, identificación y fecha de Nacimiento del paciente, fecha de la cita y tipo de cita |
-| Datos salida| N/A |
-| Actor | usuario |
+| Autor | Valentina 27/03/2022|
+| Nombre | Entrada vehículo  |
+| Descripción |registrar la entrada de los vehículos con los datos de placa, fecha y hora del ingreso, identificación del conductor   |
+| Datos entrada| Placa, fecha y hora del ingreso, identificación del conductor  |
+| Datos salida| Conductor guardado |
+| Actor | Administrador  |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup|![](https://github.com/johnpao1010/front-end/blob/452f00e7d6209454280a80b4155b131b80477408/src/assets/img/NaveEspacial.png)|
+| Mockup| |
+
+
+## Flujo
+
+| Actor | Sistema|
+| -----| ---- |
+| 1. Registrar los datos entrada |  |
+| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
+| | 4. validar si hay cupos en el parqueadero |
+| | 5. si hay cupos enviar mensaje de guardado |
+
+## Excepciones
+
+| Paso | Solución|
+| -----| ---- |
+| 3. Los datos no son vacíos | 3.1. No almaceno  |
+|  | 3.2. Mensaje en pantalla "Datos vacíos"|
+|  | 3.3. Volver a la pantalla de entrada vehículo|
+
+
