@@ -6,7 +6,7 @@
 | Datos entrada| Placa  |
 | Datos salida| Hora de salida y precio del parqueadero|
 | Actor | Administrador  |
-| Requerimiento  base  | RQ01|
+| Requerimiento  base  | R01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup| |
