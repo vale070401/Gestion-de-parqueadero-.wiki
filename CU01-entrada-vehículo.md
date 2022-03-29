@@ -1,6 +1,5 @@
 | Campo| Información|
 | -----| ---- |
-| Autor | Valentina 27/03/2022|
 | Nombre | Entrada vehículo  |
 | Descripción |Registrar la entrada de los vehículos con los datos de placa, fecha y hora del ingreso, identificación del conductor   |
 | Datos entrada| Placa, fecha y hora del ingreso, identificación del conductor  |
@@ -10,6 +9,7 @@
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup| ![Untitled Diagram drawio (1)](https://user-images.githubusercontent.com/101824603/160655426-b38e868a-2ba0-4226-93aa-65c7c99e198e.png)|
+| Autor | Valentina 27/03/2022|
 
 
 ## Flujo
