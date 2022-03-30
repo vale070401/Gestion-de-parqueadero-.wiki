@@ -9,7 +9,7 @@
 | Requerimiento  base  | R01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| |
+| Mockup|![Untitled Diagram drawio (1)](https://user-images.githubusercontent.com/101824603/160944101-317a84f4-6903-4323-8df9-e2578b8f511d.png) |
 
 
 ## Flujo
