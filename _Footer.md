@@ -1,1 +1,1 @@
-Valentina Valencia Neira- Estudiante ingeniería de sistemas- Dirigido por: Jonathan David 
+Valentina Valencia Neira- Estudiante ingeniería de sistemas- Dirigido por: Giovany Briceño
