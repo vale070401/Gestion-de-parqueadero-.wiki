@@ -5,4 +5,6 @@ Aplicación que gestiona un parqueadero de carros el cual cuenta con 20 espacios
 | Requerimientos | Versión |
 |------|-----|
 | JDK |1.8 o superior|
+| Jcalendar  |1.4 jar|
+
 
