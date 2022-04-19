@@ -3,7 +3,7 @@
 | Nombre | Entrada vehículo  |
 | Descripción |Registrar la entrada de los vehículos con los datos de placa, fecha y hora del ingreso, identificación del conductor   |
 | Datos entrada| Placa, fecha y hora del ingreso, identificación del conductor  |
-| Datos salida| Conductor guardado |
+| Datos salida| Código de guardado, placa del vehículo y día hora de ingreso|
 | Actor | Administrador  |
 | Requerimiento  base  | R01|
 | Precondiciones  | N/A|
