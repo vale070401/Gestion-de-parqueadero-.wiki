@@ -1,6 +1,5 @@
 | Campo| Información|
 | -----| ---- |
-
 | Nombre | Salida vehículo  |
 | Descripción |Registrar la salida de los vehículos con la placa, mostrara en pantalla el saldo a pagar y cuantos cupos quedan en el parqueadero |
 | Datos entrada| Placa  |
