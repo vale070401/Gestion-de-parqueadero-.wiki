@@ -17,7 +17,7 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
-| 2. Hacer click sobre botón "Buscar"| 3. Validar que los datos no estén vacíos  |
+| 2. Hacer click sobre botón "Salida"| 3. Validar que los datos no estén vacíos  |
 | | 4.Validar que el parqueadero no este vacío  |5. Validar cuanto tiempo demoro en el parqueadero|
 
 
