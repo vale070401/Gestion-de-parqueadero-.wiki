@@ -5,7 +5,7 @@
 | Datos entrada| Placa  |
 | Datos salida| Hora de salida, saldo del parqueadero y cupos restantes|
 | Actor | Administrador  |
-| Requerimiento  base  | R02|
+| Requerimiento  base  | R01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup|![Untitled Diagram drawio (1)](https://user-images.githubusercontent.com/101824603/160944101-317a84f4-6903-4323-8df9-e2578b8f511d.png) |
