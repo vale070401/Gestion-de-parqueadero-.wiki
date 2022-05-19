@@ -7,6 +7,6 @@ Aplicación que gestiona un parqueadero de carros el cual cuenta con 5 espacios,
 | JDK |1.8 o superior|
 | Jcalendar  |1.4 jar|
 | Junit  |4.8.2 o superior|
-| GestorArchivos  | |
+| GestorArchivos  |2.0 |
 
 
